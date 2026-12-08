@@ -4,7 +4,7 @@ import './BearerServicesPage.css';
 const services = [
   {
     title: 'Packages', icon: Package,
-    description: 'Fast and secure delivery of packages across Kingston, St. Catherine and Old Harbour.',
+    description: 'Fast and secure delivery of packages across Ocho Rios, St. Ann.',
     action: 'Book a delivery',
   },
   {
@@ -14,7 +14,7 @@ const services = [
   },
   {
     title: 'Car service', icon: Car,
-    description: 'Too big or heavy for a bike? We deliver by car. Ideal for large, heavy or multiple packages across Kingston, St. Catherine and Old Harbour.',
+    description: 'Too big or heavy for a bike? We deliver by car. Ideal for large, heavy or multiple packages across Ocho Rios, St. Ann.',
     action: 'Book car service',
   },
   {
@@ -33,6 +33,12 @@ const services = [
     details: 'Personal shopping, grocery runs, pharmacy pick-ups, document drop-offs, store pick-ups, bill payments and drop-offs, personal errands and business errands.',
     action: 'Book an errand',
   },
+  {
+    title: 'Weekly PriceSmart pick-ups', icon: ShoppingBasket,
+    description: 'Weekly PriceSmart pick-ups from Kingston to Ocho Rios, based on demand.',
+    details: 'Contact us to request a pick-up and confirm the next available trip.',
+    action: 'Request a PriceSmart pick-up',
+  },
 ];
 
 function bookingLink(service: string) {
@@ -49,7 +55,7 @@ export function BearerServicesPage() {
           <h1 id="bearer-title">Bearer Services</h1>
           <p className="bearer-headline">We deliver <span>more</span> than packages.</p>
           <p className="bearer-intro">From a package across town to your everyday errands, let Source Sevens take care of the trip.</p>
-          <p className="bearer-coverage"><MapPin size={18} aria-hidden="true" /> Kingston, St. Catherine & Old Harbour</p>
+          <p className="bearer-coverage"><MapPin size={18} aria-hidden="true" /> Ocho Rios, St. Ann</p>
         </div>
         <div className="bearer-hero-icon" aria-hidden="true"><Package strokeWidth={1.4} /></div>
       </section>
