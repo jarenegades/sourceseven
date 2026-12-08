@@ -123,7 +123,7 @@ export function Footer({ onNavigate }: FooterProps) {
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="h-5 w-5 text-[#FF9900] shrink-0" />
-                <a href="tel:+18765298787" className="hover:text-white transition-colors">876.5298787</a>
+                <a href="tel:+18765298787" className="hover:text-white transition-colors">(876) 529-8787</a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-5 w-5 text-[#FF9900] shrink-0" />

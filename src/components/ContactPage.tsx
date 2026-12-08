@@ -53,7 +53,7 @@ export function ContactPage() {
             Speak with Source Sevens support
           </p>
           <a href="tel:+18765298787" className="text-[#003366] hover:underline font-semibold">
-            876.5298787
+            (876) 529-8787
           </a>
         </div>
 
