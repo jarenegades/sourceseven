@@ -87,6 +87,12 @@ export function Footer({ onNavigate }: FooterProps) {
             <h3 className="text-white font-semibold text-lg mb-6">Customer Service</h3>
             <ul className="space-y-3 text-sm">
               <li>
+                <button onClick={() => handleLinkClick('/bearer-services')} className="hover:text-white transition-colors flex items-center gap-2 group">
+                  <ArrowRight className="h-3 w-3 opacity-0 group-hover:opacity-100 transition-opacity text-[#FF9900]" />
+                  Bearer Services
+                </button>
+              </li>
+              <li>
                 <button onClick={() => handleLinkClick('account')} className="hover:text-white transition-colors flex items-center gap-2 group">
                   <ArrowRight className="h-3 w-3 opacity-0 group-hover:opacity-100 transition-opacity text-[#FF9900]" />
                   My Account

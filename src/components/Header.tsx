@@ -21,7 +21,7 @@ interface HeaderProps {
   onSearchChange: (query: string) => void;
   onSearchSubmit: (query: string) => void;
   currentPage: string;
-  onNavigate: (page: 'home' | 'about' | 'blog' | 'contact' | 'cart' | 'privacy' | 'returns' | 'orders' | 'wishlist' | 'account') => void;
+  onNavigate: (page: 'home' | 'about' | 'blog' | 'contact' | 'bearer-services' | 'cart' | 'privacy' | 'returns' | 'orders' | 'wishlist' | 'account') => void;
   onOpenCategoryBrowser: () => void;
   selectedCurrency?: Currency;
   onCurrencyChange?: (currency: Currency) => void;
@@ -276,6 +276,13 @@ export function Header({
               }`}
             >
               About Us
+            </button>
+            <button
+              onClick={() => onNavigate('bearer-services')}
+              className={`hover:bg-[#004080] rounded px-2 py-1 transition-all whitespace-nowrap ${currentPage === '/bearer-services' ? 'bg-[#004080]' : ''}`}
+              aria-current={currentPage === '/bearer-services' ? 'page' : undefined}
+            >
+              Bearer Services
             </button>
             <button
               onClick={() => onNavigate('blog')}

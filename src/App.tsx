@@ -7,6 +7,7 @@ import { LoginDialog } from './components/LoginDialog';
 import { AboutPage } from './components/AboutPage';
 import { BlogPage } from './components/BlogPage';
 import { ContactPage } from './components/ContactPage';
+import { BearerServicesPage } from './components/BearerServicesPage';
 import { CartPage } from './components/CartPage';
 import { CheckoutPage } from './components/CheckoutPage';
 import { FeaturedSection } from './components/FeaturedSection';
@@ -565,6 +566,7 @@ function AppContent() {
         <Route path="/about" element={<AboutPage />} />
         <Route path="/blog" element={<BlogPage />} />
         <Route path="/contact" element={<ContactPage />} />
+        <Route path="/bearer-services" element={<BearerServicesPage />} />
         <Route path="/privacy" element={<PrivacyPolicyPage />} />
         <Route path="/terms" element={<TermsConditionsPage />} />
         <Route path="/returns" element={<ReturnPolicyPage />} />
