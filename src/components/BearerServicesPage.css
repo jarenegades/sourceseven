@@ -6,8 +6,8 @@
 .bearer-intro { color: #dce8f5; max-width: 580px; font-size: 17px; line-height: 1.7; margin: 0; }
 .bearer-coverage { display: flex; align-items: center; gap: 8px; color: #ffcc80; font-size: 14px; margin: 24px 0 0; }
 .bearer-coverage svg { flex-shrink: 0; }
-.bearer-hero-icon { display: flex; align-items: center; justify-content: center; width: 160px; height: 160px; flex-shrink: 0; color: #ff9900; }
-.bearer-hero-icon svg { width: 128px; height: 128px; }
+.bearer-hero > div { flex: 1; min-width: 0; }
+.bearer-hero-image { width: 46%; height: auto; object-fit: contain; flex-shrink: 0; }
 .bearer-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .bearer-card { display: flex; flex-direction: column; align-items: flex-start; background: white; border: 1px solid #dce3eb; border-radius: 14px; padding: 28px; }
 .bearer-service-icon { display: flex; align-items: center; justify-content: center; width: 60px; height: 60px; border-radius: 14px; color: #003366; background: #fff1db; margin-bottom: 24px; }
@@ -39,5 +39,5 @@
 .bearer-contact p { color: #435971; font-size: 15px; line-height: 1.6; margin: 0; }
 .bearer-contact a { display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px; min-height: 48px; background: #003366; color: white; border-radius: 6px; white-space: nowrap; font-weight: 600; text-decoration: none; }
 .bearer-contact a:hover { background: #004080; }
-@media (max-width: 1000px) { .bearer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .bearer-hero-icon { width: 100px; } .bearer-hero-icon svg { width: 100px; height: 100px; } }
-@media (max-width: 640px) { .bearer-services { padding-top: 20px; } .bearer-hero { padding: 28px 24px; } .bearer-hero-icon { display: none; } .bearer-grid { grid-template-columns: 1fr; gap: 16px; } .bearer-card { padding: 24px; } .bearer-contact { align-items: flex-start; flex-direction: column; padding: 24px; } }
+@media (max-width: 1000px) { .bearer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .bearer-hero { flex-direction: column; align-items: flex-start; } .bearer-hero-image { width: 100%; max-width: 560px; align-self: center; } }
+@media (max-width: 640px) { .bearer-services { padding-top: 20px; } .bearer-hero { padding: 28px 24px; } .bearer-grid { grid-template-columns: 1fr; gap: 16px; } .bearer-card { padding: 24px; } .bearer-contact { align-items: flex-start; flex-direction: column; padding: 24px; } }

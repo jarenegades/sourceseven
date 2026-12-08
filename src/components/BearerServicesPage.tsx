@@ -54,7 +54,7 @@ export function BearerServicesPage() {
           <p className="bearer-intro">From a package across town to your everyday errands, let Source Sevens take care of the trip.</p>
           <p className="bearer-coverage"><MapPin size={18} aria-hidden="true" /> Ocho Rios, St. Ann</p>
         </div>
-        <div className="bearer-hero-icon" aria-hidden="true"><Package strokeWidth={1.4} /></div>
+        <img className="bearer-hero-image" src="/source-sevens-van-motorcycle.png" alt="Source Sevens branded delivery van and motorcycle" width={1672} height={941} fetchPriority="high" />
       </section>
 
       <section className="bearer-grid" aria-label="Available bearer services">
