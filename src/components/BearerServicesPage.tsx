@@ -1,5 +1,7 @@
 import { ArrowRight, Building2, Car, MapPin, Package, Phone, ShoppingBasket, UtensilsCrossed, Zap } from 'lucide-react';
 import './BearerServicesPage.css';
+import { useState } from 'react';
+import { BearerBookingDialog } from './BearerBookingDialog';
 
 const services = [
   {
@@ -41,13 +43,8 @@ const services = [
   },
 ];
 
-function bookingLink(service: string) {
-  const subject = encodeURIComponent(`Bearer service request: ${service}`);
-  const body = encodeURIComponent(`Hi Source Sevens,\n\nI'd like to book ${service.toLowerCase()}.\n\nName:\nPhone number:\nPick-up location:\nDrop-off location:\nPreferred date and time:\nPackage or request details:\n\nPlease confirm availability and pricing. Thank you!`);
-  return `mailto:Sevensjamaica@gmail.com?subject=${subject}&body=${body}`;
-}
-
 export function BearerServicesPage() {
+  const [bookingService, setBookingService] = useState<string | null>(null);
   return (
     <div className="bearer-services">
       <section className="bearer-hero" aria-labelledby="bearer-title">
@@ -67,7 +64,7 @@ export function BearerServicesPage() {
             <h2>{title}</h2>
             <p>{description}</p>
             {details && <p className="bearer-details">{details}</p>}
-            <a className="bearer-book" href={bookingLink(title)}>{action}<ArrowRight size={18} aria-hidden="true" /></a>
+            <button type="button" className="bearer-book" onClick={() => setBookingService(title)} aria-haspopup="dialog">{action}<ArrowRight size={18} aria-hidden="true" /></button>
           </article>
         ))}
       </section>
@@ -75,10 +72,11 @@ export function BearerServicesPage() {
       <section className="bearer-contact" aria-labelledby="bearer-contact-title">
         <div>
           <h2 id="bearer-contact-title">Tell us what needs to get there.</h2>
-          <p>Choose a service to email your request, or call us to arrange your delivery.</p>
+          <p>Choose a service to book through WhatsApp, or call us to arrange your delivery.</p>
         </div>
         <a href="tel:+18765298787"><Phone size={20} aria-hidden="true" />(876) 529-8787</a>
       </section>
+      {bookingService && <BearerBookingDialog key={bookingService} service={bookingService} onClose={() => setBookingService(null)} />}
     </div>
   );
 }
