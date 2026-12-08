@@ -52,8 +52,8 @@ export function ContactPage() {
           <p className="text-gray-600 text-sm mb-3">
             Speak with Source Sevens support
           </p>
-          <a href="tel:+18765776682" className="text-[#003366] hover:underline font-semibold">
-            (876) 577-6682
+          <a href="tel:+18765298787" className="text-[#003366] hover:underline font-semibold">
+            876.5298787
           </a>
         </div>
 

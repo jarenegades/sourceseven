@@ -160,7 +160,7 @@ export function PrivacyPolicyPage() {
               <div className="text-gray-700 space-y-1">
                 <p><strong>Source Sevens</strong></p>
                 <p>Email: Sevensjamaica@gmail.com</p>
-                <p>Phone: (876) 577-6682</p>
+                <p>Phone: 876.5298787</p>
                 <p>Address: Kingston, Jamaica</p>
               </div>
             </div>
