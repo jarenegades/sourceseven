@@ -7,7 +7,7 @@
 .bearer-coverage { display: flex; align-items: center; gap: 8px; color: #ffcc80; font-size: 14px; margin: 24px 0 0; }
 .bearer-coverage svg { flex-shrink: 0; }
 .bearer-hero > div { flex: 1; min-width: 0; }
-.bearer-hero-image { width: 46%; height: auto; object-fit: contain; flex-shrink: 0; }
+.bearer-hero-image { width: 46%; height: auto; object-fit: contain; flex-shrink: 0; background: #fff; padding: 16px; border-radius: 14px; }
 .bearer-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .bearer-card { display: flex; flex-direction: column; align-items: flex-start; background: white; border: 1px solid #dce3eb; border-radius: 14px; padding: 28px; }
 .bearer-service-icon { display: flex; align-items: center; justify-content: center; width: 60px; height: 60px; border-radius: 14px; color: #003366; background: #fff1db; margin-bottom: 24px; }
