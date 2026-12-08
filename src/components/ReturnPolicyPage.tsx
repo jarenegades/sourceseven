@@ -74,7 +74,7 @@ export function ReturnPolicyPage() {
                 </div>
                 <h3 className="text-[#003366] mb-2">Contact Us</h3>
                 <p className="text-sm text-gray-700">
-                  Email us at Sevensjamaica@gmail.com or call (876) 529-8787 to initiate your return request.
+                  Email us at Sevensjamaica@gmail.com or call (876) 577-6682 to initiate your return request.
                 </p>
               </div>
 
@@ -189,7 +189,7 @@ export function ReturnPolicyPage() {
               <div className="text-gray-700 space-y-1">
                 <p><strong>Source Sevens</strong></p>
                 <p>Email: Sevensjamaica@gmail.com</p>
-                <p>Phone: (876) 529-8787</p>
+                <p>Phone: (876) 577-6682</p>
                 <p>Address: Kingston, Jamaica</p>
               </div>
             </div>

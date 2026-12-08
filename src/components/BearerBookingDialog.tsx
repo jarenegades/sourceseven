@@ -48,7 +48,7 @@ export function BearerBookingDialog({ service, onClose }: BearerBookingDialogPro
       'Please confirm availability and pricing. Thank you!',
     ].join('\n');
     setOpenedWhatsApp(true);
-    window.open(`https://wa.me/18765298787?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+    window.open(`https://wa.me/18765776682?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
   }
 
   return (
@@ -77,7 +77,7 @@ export function BearerBookingDialog({ service, onClose }: BearerBookingDialogPro
           <label htmlFor="bearer-details">{detailsLabel} *<textarea id="bearer-details" name="details" required rows={3} maxLength={1500} /></label>
           <label htmlFor="bearer-notes">Additional instructions (optional)<textarea id="bearer-notes" name="notes" rows={2} maxLength={500} placeholder="Recipient contact, access instructions or anything else we should know" /></label>
           {isPriceSmart && <p className="bearer-form-hint">Weekly PriceSmart trips from Kingston to Ocho Rios are based on demand. Your preferred date is subject to confirmation.</p>}
-          <p className="bearer-form-hint bearer-whatsapp-text">WhatsApp will open with your answers. Tap Send there to share your request with (876) 529-8787. Your booking is confirmed only after our team replies.</p>
+          <p className="bearer-form-hint bearer-whatsapp-text">WhatsApp will open with your answers. Tap Send there to share your request with (876) 577-6682. Your booking is confirmed only after our team replies.</p>
           <button type="submit" className="bearer-book"><MessageCircle size={20} aria-hidden="true" />Continue to WhatsApp</button>
           {openedWhatsApp && <p role="status" className="bearer-form-hint bearer-whatsapp-text">Your WhatsApp message is ready. If it didn’t open, allow pop-ups and try again. Remember to tap Send in WhatsApp.</p>}
         </form>

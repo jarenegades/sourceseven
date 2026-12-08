@@ -74,7 +74,7 @@ export function BearerServicesPage() {
           <h2 id="bearer-contact-title">Tell us what needs to get there.</h2>
           <p>Choose a service to book through WhatsApp, or call us to arrange your delivery.</p>
         </div>
-        <a href="tel:+18765298787"><Phone size={20} aria-hidden="true" />(876) 529-8787</a>
+        <a href="tel:+18765776682"><Phone size={20} aria-hidden="true" />(876) 577-6682</a>
       </section>
       {bookingService && <BearerBookingDialog key={bookingService} service={bookingService} onClose={() => setBookingService(null)} />}
     </div>
