@@ -29,6 +29,8 @@
 .bearer-booking-form input::placeholder, .bearer-booking-form textarea::placeholder { color: #64748b; }
 .bearer-booking-form input:focus-visible, .bearer-booking-form textarea:focus-visible { outline: 2px solid #0055aa; outline-offset: 2px; }
 .bearer-form-hint { font-size: 13px; line-height: 1.6; color: #4b5563; margin: 0; }
+.bearer-whatsapp-text { text-align: center; }
+.bearer-booking-form .bearer-book { justify-content: center; text-align: center; }
 @media (max-width: 480px) { .bearer-form-row { grid-template-columns: 1fr; } }
 .bearer-book svg { flex-shrink: 0; }
 .bearer-services a:focus-visible { outline: 3px solid #0055aa; outline-offset: 4px; }
